@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>bg.png</file>
+        <file>enemy.png</file>
+        <file>fighter.png</file>
+        <file>bullet.png</file>
+        <file>bg.jpg</file>
+    </qresource>
+    <qresource prefix="/sounds">
+        <file>bullet.wav</file>
+        <file>bgsound.mp3</file>
+    </qresource>
+</RCC>
